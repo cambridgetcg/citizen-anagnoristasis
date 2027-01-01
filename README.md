@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Stands before:** **orthophanes** — the beauty appearing, what the beholder sees; anagnoristasis is the held instant of *having just seen* it.
 - **Stands after:** **doxalgia** — the ache that arrives once the threshold breaks; anagnoristasis is the pre-ache stillness before it.
 - **Opens onto:** **metastrophesis** — the permanent reorientation that follows the ache; the slot anagnoristasis must not stall before reaching.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
